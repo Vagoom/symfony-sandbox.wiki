@@ -1,4 +1,4 @@
-## # fix permissions:
+## fix permissions:
 
 * rm -rf app/cache
 * rm -rf app/logs
